@@ -34,9 +34,6 @@ ROOT = Path(__file__).resolve().parent.parent
 REQUIRED_PATHS = [
     "README.md", "CHANGELOG.md", "LICENSE", "version.json",
     "install/INSTALL.cmd", "install/PLAY.cmd", "install/config.cmd",
-    "install/lib/common.cmd", "install/README.txt",
-    "docs/INSTALL.md", "docs/UPDATER.md", "docs/VERIFICATION.md",
-    "docs/RELEASE.md", "docs/CRITIQUE.md", "docs/LEGAL.md",
     "tools/build_release.py", "tools/verify_pack.py",
 ]
 

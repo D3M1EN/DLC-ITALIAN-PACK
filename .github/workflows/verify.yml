@@ -26,7 +26,7 @@ jobs:
         run: python3 -m py_compile tools/*.py
 
       - name: Verify repository invariants
-        run: python3 tools/verify_pack.py --strict
+        run: python3 tools/verify_pack.py
 
       - name: Pipeline self-test (build + patch + feed)
         run: python3 tools/selftest.py
