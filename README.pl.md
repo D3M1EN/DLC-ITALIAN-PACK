@@ -31,7 +31,7 @@ Ten mod jest **całkowicie darmowy**. Każda wpłata to wyłącznie dobrowolne p
 2. **Rozpakuj i przeciągnij pliki** do folderu z grą, potwierdzając zamianę wszystkich plików.
 3. **Uruchom grę** przez nasz plik `.exe` — automatycznie sprawdzi aktualizacje i usunie zbędny folder `Update`, jeśli istnieje.
 
-![Demo instalacji (testowy GIF — zostanie zastąpiony)](docs/assets/demo-install.gif)
+![Demo instalacji (testowy GIF — zostanie zastąpiony)](https://media1.tenor.com/m/0b0rz55Oz48AAAAd/need-for-speed-the-run.gif)
 
 > 💡 **Uwaga:** jeśli nie masz internetu, pojawi się krótki komunikat; kliknij **OK**, aby uruchomić grę w trybie offline.
 

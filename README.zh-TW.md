@@ -31,7 +31,7 @@
 2. **解壓縮並拖曳檔案**至遊戲資料夾，確認覆蓋所有檔案。
 3. 透過我們的 `.exe` **啟動遊戲** — 它會自動檢查更新並移除多餘的 `Update` 資料夾。
 
-![安裝示範（測試 GIF）](docs/assets/demo-install.gif)
+![安裝示範（測試 GIF）](https://media1.tenor.com/m/0b0rz55Oz48AAAAd/need-for-speed-the-run.gif)
 
 > 💡 **提示：** 若無網路連線，會顯示簡短通知；點擊 **OK** 即可離線啟動遊戲。
 

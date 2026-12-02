@@ -31,7 +31,7 @@ Diese Mod ist **100 % kostenlos**. Jeder Beitrag ist eine rein freiwillige Anerk
 2. **Entpacke und ziehe die Dateien** in deinen Spielordner und bestätige das Ersetzen.
 3. **Starte das Spiel** über unsere `.exe` — sie prüft auf Updates und entfernt automatisch den Ordner `Update`, falls vorhanden.
 
-![Installations-Demo (Platzhalter-GIF)](docs/assets/demo-install.gif)
+![Installations-Demo (Platzhalter-GIF)](https://media1.tenor.com/m/0b0rz55Oz48AAAAd/need-for-speed-the-run.gif)
 
 > 💡 **Hinweis:** Ohne Internet erscheint ein kurzer Hinweis; klicke auf **OK**, um offline zu spielen.
 
