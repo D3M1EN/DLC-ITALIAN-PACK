@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Як встановити мод
+    url: https://github.com/D3M1EN/DLC-ITALIAN-PACK/blob/main/docs/INSTALL.md
+    about: Покрокова інструкція, вимоги, вирішення типових проблем
+  - name: Як працюють оновлення
+    url: https://github.com/D3M1EN/DLC-ITALIAN-PACK/blob/main/docs/UPDATER.md
+    about: Що саме завантажується, чому патч, що буде без мережі
+  - name: Проблема з безпекою
+    url: https://github.com/D3M1EN/DLC-ITALIAN-PACK/blob/main/SECURITY.md
+    about: Не створюйте публічний issue — дивіться SECURITY.md

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/D3M1EN/DLC-ITALIAN-PACK/manifest.schema.json",
+  "title": "Italian Pack release manifest",
+  "type": "object",
+  "required": ["schema", "product", "version", "version_id", "released_utc",
+               "requires_rfyl", "assets"],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {"const": 1},
+    "product": {"const": "italian-pack"},
+    "title": {"type": "string"},
+    "channel": {"enum": ["stable", "beta"]},
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.(0|[1-9]\\d?)\\.(0|[1-9]\\d?)$",
+      "description": "major.minor.patch, minor and patch are at most 99"
+    },
+    "version_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "major*10000 + minor*100 + patch, compared numerically by PLAY.cmd"
+    },
+    "released_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T.*Z$"},
+    "requires_rfyl": {
+      "const": false,
+      "description": "this product must stay independent of Race For Your Life"
+    },
+    "game": {
+      "type": "object",
+      "properties": {
+        "exe": {"type": "string"},
+        "data_dir": {"type": "string"}
+      }
+    },
+    "install_dir": {"type": "string", "description": "subfolder inside the game directory"},
+    "notes_url": {"type": "string", "format": "uri"},
+    "assets": {
+      "type": "object",
+      "required": ["full"],
+      "properties": {
+        "full": {"$ref": "#/$defs/asset"},
+        "patches": {"type": "array", "items": {"$ref": "#/$defs/patch"}}
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "files": {"type": "integer", "minimum": 0},
+        "bytes": {"type": "integer", "minimum": 0}
+      }
+    }
+  },
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "required": ["name", "url", "sha256", "size"],
+      "properties": {
+        "name": {"type": "string"},
+        "url": {"type": "string", "format": "uri"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "size": {"type": "integer", "minimum": 1}
+      }
+    },
+    "patch": {
+      "allOf": [
+        {"$ref": "#/$defs/asset"},
+        {
+          "type": "object",
+          "required": ["from", "from_id"],
+          "properties": {
+            "from": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+            "from_id": {"type": "integer", "minimum": 1}
+          }
+        }
+      ]
+    }
+  }
+}

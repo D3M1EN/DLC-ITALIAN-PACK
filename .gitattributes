@@ -1,0 +1,22 @@
+# Normalise on commit, keep the shipped batch files usable on Windows.
+* text=auto
+
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+*.txt  text eol=crlf
+
+*.py     text eol=lf
+*.json   text eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.sha256 text eol=crlf
+
+# Binary safety net: never let git "fix" line endings in assets.
+*.zip binary
+*.sb  binary
+*.toc binary
+*.asi binary
+*.exe binary
+*.png binary
+*.jpg binary

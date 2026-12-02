@@ -1,0 +1,48 @@
+name: verify
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: lint, invariants, pipeline self-test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile tools
+        run: python3 -m py_compile tools/*.py
+
+      - name: Verify repository invariants
+        run: python3 tools/verify_pack.py
+
+      - name: Pipeline self-test (build + patch + feed)
+        run: python3 tools/selftest.py
+
+      - name: No release assets committed
+        run: |
+          if git ls-files | grep -E '\.(zip|sb|toc|asi)$'; then
+            echo "::error::binary game assets or release archives are tracked by git"
+            exit 1
+          fi
+          echo "no binaries tracked"
+
+      - name: No RFYL artefacts in this product
+        run: |
+          if git ls-files | grep -iE 'rfyl|raceforyourlife'; then
+            echo "::error::RFYL file tracked in the Italian Pack repository"
+            exit 1
+          fi
+          echo "no RFYL artefacts"
