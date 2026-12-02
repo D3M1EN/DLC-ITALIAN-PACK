@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "product": "italian-pack",
+  "title": "Italian Pack for NFS: The Run",
+  "channel": "stable",
+  "version": "14.4.0",
+  "version_id": 140400,
+  "released_utc": "2026-12-02T00:00:00Z",
+  "requires_rfyl": false,
+  "game": {
+    "exe": "Need For Speed The Run.exe",
+    "data_dir": "Data/Win32"
+  },
+  "install_dir": "ItalianPack",
+  "notes_url": "https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v14.4.0",
+  "assets": {
+    "full": {
+      "name": "ItalianPack-14.4.0.zip",
+      "url": "https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/download/v14.4.0/ItalianPack-14.4.0.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 443572
+    },
+    "patches": [
+      {
+        "from": "14.3.0",
+        "from_id": 140300,
+        "name": "patch-14.3.0-to-14.4.0.zip",
+        "url": "https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/download/v14.4.0/patch-14.3.0-to-14.4.0.zip",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 81920
+      }
+    ]
+  },
+  "stats": {
+    "files": 0,
+    "bytes": 0
+  }
+}
