@@ -31,7 +31,7 @@ This mod is **100% free**. Any contribution is strictly voluntary financial grat
 2. **Extract and drag-and-drop** the files into your game folder, replacing existing files when prompted.
 3. **Launch the game** via our `.exe` — it will quietly check for updates and automatically remove the `Update` folder if present.
 
-![Installation demo (placeholder GIF — will be replaced)](https://media1.tenor.com/m/0b0rz55Oz48AAAAd/need-for-speed-the-run.gif)
+![Installation demo (placeholder GIF — will be replaced)](docs/assets/demo-install.gif)
 
 > 💡 **Note:** If you are offline, a short notice will appear; click **OK** to launch the game normally without updates.
 

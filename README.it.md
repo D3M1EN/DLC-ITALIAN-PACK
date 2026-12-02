@@ -31,7 +31,7 @@ Questa mod è **completamente gratuita**. Ogni contributo è esclusivamente un r
 2. **Estrai e trascina i file** nella cartella del gioco, confermando la sostituzione dei file.
 3. **Avvia il gioco** tramite il nostro `.exe` — controllerà gli aggiornamenti ed eliminerà automaticamente la cartella `Update` se presente.
 
-![Demo installazione (GIF di prova — verrà sostituita)](https://media1.tenor.com/m/0b0rz55Oz48AAAAd/need-for-speed-the-run.gif)
+![Demo installazione (GIF di prova — verrà sostituita)](docs/assets/demo-install.gif)
 
 > 💡 **Nota:** se sei offline, apparirà un breve avviso; clicca **OK** per avviare comunque il gioco senza aggiornamenti.
 

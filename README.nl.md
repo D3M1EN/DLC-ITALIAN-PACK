@@ -31,7 +31,7 @@ Deze mod is **100% gratis**. Elke bijdrage is strikt vrijwillige dankbaarheid vo
 2. **Pak uit en sleep de bestanden** naar je spelmap en vervang bestaande bestanden.
 3. **Start het spel** via onze `.exe` — deze controleert op updates en verwijdert automatisch de map `Update` indien aanwezig.
 
-![Installatiedemo (test-GIF)](https://media1.tenor.com/m/0b0rz55Oz48AAAAd/need-for-speed-the-run.gif)
+![Installatiedemo (test-GIF)](docs/assets/demo-install.gif)
 
 > 💡 **Opmerking:** als je offline bent, verschijnt er een korte melding; klik op **OK** om offline te spelen.
 
