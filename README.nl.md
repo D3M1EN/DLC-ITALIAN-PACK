@@ -47,6 +47,12 @@ Deze mod is **100% gratis**. Elke bijdrage is strikt vrijwillige dankbaarheid vo
 
 ---
 
+## 🐛 Meld een bug (Logs)
+
+Als het spel is **gecrasht** of **een functie niet werkt**, stuur dan de bestanden uit de map `Logs` via [Issues](https://github.com/D3M1EN/RACE-FOR-YOUR-LIFE/issues) zodat dit opgelost kan worden.
+
+---
+
 ## 👤 Auteur & Licentie
 
 - **Auteur van mod & port:** `D3M1EN`

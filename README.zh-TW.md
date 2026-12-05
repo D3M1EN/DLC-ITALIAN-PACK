@@ -47,6 +47,12 @@
 
 ---
 
+## 🐛 回報錯誤 (Logs)
+
+僅在遊戲**閃退（Crash）**或**某項功能無法運作**時，請將 `Logs` 資料夾內的檔案傳送至 [Issues](https://github.com/D3M1EN/RACE-FOR-YOUR-LIFE/issues)，以便協助修復問題。
+
+---
+
 ## 👤 作者與授權
 
 - **模組與移植作者：** `D3M1EN`

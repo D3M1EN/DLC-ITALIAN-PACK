@@ -47,6 +47,12 @@ Ten mod jest **całkowicie darmowy**. Każda wpłata to wyłącznie dobrowolne p
 
 ---
 
+## 🐛 Zgłoś błąd (Logs)
+
+Jeśli gra **się wyłączyła (crash)** lub **jakaś funkcja nie działa**, prześlij pliki z folderu `Logs` w zakładce [Issues](https://github.com/D3M1EN/RACE-FOR-YOUR-LIFE/issues) — pomoże to naprawić błąd.
+
+---
+
 ## 👤 Autor i licencja
 
 - **Autor moda i portu:** `D3M1EN`

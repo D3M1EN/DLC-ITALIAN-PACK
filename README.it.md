@@ -47,6 +47,12 @@ Questa mod è **completamente gratuita**. Ogni contributo è esclusivamente un r
 
 ---
 
+## 🐛 Segnala un bug (Logs)
+
+Se il gioco è **crashato** o **una funzione non funziona**, invia i file dalla cartella `Logs` nella sezione [Issues](https://github.com/D3M1EN/RACE-FOR-YOUR-LIFE/issues) per aiutarci a risolvere il problema.
+
+---
+
 ## 👤 Crediti e Licenza
 
 - **Autore della mod e del port:** `D3M1EN`
