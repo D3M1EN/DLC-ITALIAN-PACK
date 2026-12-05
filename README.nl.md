@@ -29,7 +29,7 @@ Deze mod is **100% gratis**. Elke bijdrage is strikt vrijwillige dankbaarheid vo
 
 1. **Download het mod-archief** van Mega *(link volgt bij release)*.
 2. **Pak uit en sleep de bestanden** naar je spelmap en vervang bestaande bestanden.
-3. **Verwijder de map `Update`** in je spelmap (indien aanwezig) en start `Need For Speed The Run.exe`.
+3. **Start `Need For Speed The Run.exe`.**
 
 ![Installatiedemo (test-GIF)](docs/assets/demo-install.gif)
 

@@ -29,7 +29,7 @@
 
 1. 從 Mega **下載模組壓縮檔** *（連結將於發布後補上）*。
 2. **解壓縮並拖曳檔案**至遊戲資料夾，確認覆蓋所有檔案。
-3. **刪除遊戲資料夾內的 `Update` 資料夾**（若存在），並啟動 `Need For Speed The Run.exe`。
+3. **啟動 `Need For Speed The Run.exe`。**
 
 ![安裝示範（測試 GIF）](docs/assets/demo-install.gif)
 

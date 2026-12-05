@@ -29,7 +29,7 @@
 
 1. Megaから**MODアーカイブをダウンロード**します *(リンクはリリース時に追加)*。
 2. 解凍してゲームフォルダに**ドラッグ＆ドロップ**し、すべてのファイルを上書きします。
-3. ゲームフォルダ内の **`Update` フォルダを削除**（存在する場合）し、`Need For Speed The Run.exe` を起動します。
+3. **`Need For Speed The Run.exe` を起動します。**
 
 ![インストールデモ（テストGIF）](docs/assets/demo-install.gif)
 

@@ -29,7 +29,7 @@ Ce mod est **100 % gratuit**. Toute contribution est uniquement un remerciement 
 
 1. **Téléchargez l'archive du mod** depuis Mega *(le lien sera ajouté à la sortie)*.
 2. **Extrayez et glissez-déposez** les fichiers dans le dossier du jeu en remplaçant les fichiers existants.
-3. **Supprimez le dossier `Update`** dans le répertoire du jeu (s'il existe) et lancez `Need For Speed The Run.exe`.
+3. **Lancez `Need For Speed The Run.exe`.**
 
 ![Démo d'installation (GIF de test)](docs/assets/demo-install.gif)
 
