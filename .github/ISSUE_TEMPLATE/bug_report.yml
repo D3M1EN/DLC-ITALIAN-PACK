@@ -1,0 +1,79 @@
+name: Bug report
+description: Гра запускається неправильно, мод не ставиться, оновлення не працює
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Дякую за звіт. Найкорисніше — точні дані, а не «не працює».
+        Будь ласка, перевірте, чи проблема вже описана в issues.
+  - type: input
+    id: version
+    attributes:
+      label: Версія моду
+      description: З `ItalianPack\version.txt` (рядок `version=`) або з назви архіву
+      placeholder: "14.4.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Коли з'являється проблема
+      options:
+        - Інсталятор INSTALL.cmd
+        - Лаунчер PLAY.cmd
+        - Оновлення
+        - Головне меню
+        - Гараж / вибір автомобіля
+        - Завантаження гонки
+        - Гонка
+        - Інше
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+      description: Версія й розрядність
+      placeholder: "Windows 10 22H2 x64"
+    validations:
+      required: true
+  - type: dropdown
+    id: rfyl
+    attributes:
+      label: Чи встановлений RFYL
+      options:
+        - "Ні, чиста гра"
+        - "Так, RFYL стоїть"
+        - "Не знаю"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Кроки відтворення
+      placeholder: |
+        1. Розпакував архів у D:\Games\NFS The Run
+        2. Запустив INSTALL.cmd, отримав "Verified: 42 ok, 0 failed"
+        3. Запустив PLAY.cmd
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Хвіст логу
+      description: Останні 30 рядків із `ItalianPack\logs\play-N.log` або `install-N.log`
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Перевірено
+      options:
+        - label: Я перевірив(ла), що гра запускається без мода
+          required: true
+        - label: Я не додавав(ла) до звіту персональні дані
+          required: true

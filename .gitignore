@@ -1,0 +1,27 @@
+# ---- release artifacts (never in git) -------------------------------------
+dist/
+build/
+*.zip
+SHA256SUMS.txt
+
+# ---- game files: payload is shipped through GitHub Releases ---------------
+install/payload/*
+!install/payload/README.md
+
+# ---- runtime leftovers ----------------------------------------------------
+logs/
+BACKUPS/
+.lastcheck
+*.log
+
+# ---- python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+
+# ---- editors / OS ---------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "product": "italian-pack",
+  "title": "Italian Pack for NFS: The Run",
+  "channel": "stable",
+  "version": "14.4.0",
+  "version_id": 140400,
+  "status": "release-candidate",
+  "published": false,
+  "requires_rfyl": false,
+  "min_supported_version_id": 140000,
+  "game": {
+    "name": "Need for Speed: The Run",
+    "exe": "Need For Speed The Run.exe",
+    "data_dir": "Data/Win32",
+    "engine": "Frostbite 2"
+  },
+  "source_of_truth": {
+    "location": "Google Drive / AgentV8 / AGENTV8_ITALIAN_PACK_v14.4.zip",
+    "drive_file_id": "13SpjlFKW4y1zBgFQYmvyHXjgrUYItr67",
+    "size_bytes": 443572,
+    "sha256": null,
+    "note": "SHA-256 не зафіксовано: архів не розпаковувався під час підготовки репозиторію. Заповнити перед релізом."
+  },
+  "verification": {
+    "static_checks": "pass",
+    "gameplay_tested_by_owner": false,
+    "native_windows_tested": false,
+    "note": "v14.4 перевірено статично (41/41 py_compile, ABI-перевірки хуків, verify_exe). Геймплей у грі не підтверджено."
+  }
+}

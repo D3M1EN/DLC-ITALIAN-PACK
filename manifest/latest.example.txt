@@ -1,0 +1,19 @@
+# Italian Pack - update feed
+# Flat key=value. ASCII only. CRLF only. Parsed by PLAY.cmd.
+format=1
+product=italian-pack
+channel=stable
+version=14.4.0
+version_id=140400
+released_utc=2026-12-02T00:00:00Z
+requires_rfyl=0
+notes_url=https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v14.4.0
+full_name=ItalianPack-14.4.0.zip
+full_url=https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/download/v14.4.0/ItalianPack-14.4.0.zip
+full_sha256=0000000000000000000000000000000000000000000000000000000000000000
+full_size=443572
+patch_from_id=140300
+patch_name=patch-14.3.0-to-14.4.0.zip
+patch_url=https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/download/v14.4.0/patch-14.3.0-to-14.4.0.zip
+patch_sha256=0000000000000000000000000000000000000000000000000000000000000000
+patch_size=81920
