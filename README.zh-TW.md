@@ -6,7 +6,7 @@
 
 適用於 **Need for Speed: The Run** 的 *Italian Pack* DLC（Xbox 360 → PC 移植）與 **Race For Your Life** 模組。
 
-> **狀態：** 準備發布 (`v14.4.0`)
+> **狀態：** 正式發布 (`v1`)
 
 ---
 
@@ -39,9 +39,11 @@
 
 ## 📋 特色
 
-- 完整支援 **Italian Pack** 車輛與內容。
-- 逐步推出 **Race For Your Life** 更新，無需重新下載整個壓縮檔。
-- 您的存檔與成就將保持安全。
+- **官方 Italian Pack DLC 的所有內容現已加入 PC 版遊戲：**
+  - **7 輛**原廠車 + **4 輛** Signature Edition + **4 輛** *Need for Speed* Edition（**Alfa Romeo 8C Competizione**, **Lamborghini Diablo SV**, **Lamborghini Gallardo LP 570-4 Superleggera**, **Lancia Delta HF Integrale Evoluzione II**, **Maserati GranTurismo MC Stradale**, **Maserati MC12**, **Pagani Zonda R**）。
+  - **10 場** Challenge Series 賽事（*Italian Challenges* 5 場、*Italy vs. The World* 5 場）。
+- **RFYL (Race For Your Life)：** 將於未來的更新中另行推出。
+- **`.asi` 相容性：** 不保證與其他 `.asi` 模組相容 — 未來的更新套件中只會包含 **RFYL** 作為唯一腳本。
 
 ---
 

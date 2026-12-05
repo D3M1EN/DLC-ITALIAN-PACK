@@ -6,7 +6,7 @@
 
 Przeniesiony dodatek *Italian Pack* (Xbox 360 → PC) oraz modyfikacja **Race For Your Life** do **Need for Speed: The Run**.
 
-> **Status:** przygotowanie do wydania (`v14.4.0`)
+> **Status:** wydanie (`v1`)
 
 ---
 
@@ -39,9 +39,11 @@ Ten mod jest **całkowicie darmowy**. Każda wpłata to wyłącznie dobrowolne p
 
 ## 📋 Funkcje
 
-- Wszystkie samochody i zawartość **Italian Pack** działają na PC.
-- Stopniowe aktualizacje **Race For Your Life** bez ponownego pobierania całego archiwum.
-- Twój profil i osiągnięcia pozostają bezpieczne.
+- **Cała oficjalna zawartość Italian Pack DLC jest teraz w grze na PC:**
+  - **7** aut bazowych + **4** Signature Edition + **4** *Need for Speed* Edition (**Alfa Romeo 8C Competizione**, **Lamborghini Diablo SV**, **Lamborghini Gallardo LP 570-4 Superleggera**, **Lancia Delta HF Integrale Evoluzione II**, **Maserati GranTurismo MC Stradale**, **Maserati MC12**, **Pagani Zonda R**).
+  - **10** wyścigów Challenge Series (*Italian Challenges* — 5 wyścigów, *Italy vs. The World* — 5 wyścigów).
+- **RFYL (Race For Your Life):** pojawi się osobno w przyszłej aktualizacji.
+- **Zgodność z `.asi`:** zgodność z innymi modami `.asi` nie jest gwarantowana — **RFYL** będzie jedynym skryptem w przyszłym pakiecie aktualizacyjnym.
 
 ---
 
