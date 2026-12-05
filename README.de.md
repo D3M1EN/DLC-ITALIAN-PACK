@@ -31,7 +31,6 @@ Diese Mod ist **100 % kostenlos**. Jeder Beitrag ist eine rein freiwillige Anerk
 2. **Entpacke und ziehe die Dateien** in deinen Spielordner und bestätige das Ersetzen.
 3. **Starte `Need For Speed The Run.exe`.**
 
-![Installations-Demo (Platzhalter-GIF)](docs/assets/demo-install.gif)
 
 > 💡 **Updates:** aktuell erscheinen Updates als komplettes Archiv (neu herunterladen und Dateien ersetzen). Später ist ein leichter `.bat`-Fixer geplant: einfach neben die `.exe` des Spiels legen, starten – nach dem Fix löscht er sich selbst.
 
