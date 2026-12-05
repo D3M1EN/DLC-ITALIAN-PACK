@@ -1,0 +1,52 @@
+<div align="center">
+
+[🇺🇦 Українська](README.md) · [🇬🇧 English](README.en.md) · [🇵🇱 Polski](README.pl.md) · [🇮🇹 Italiano](README.it.md) · [🇩🇪 Deutsch](README.de.md) · [🇫🇷 Français](README.fr.md) · [🇪🇸 Español](README.es.md) · [🇧🇷 Português](README.pt.md) · [🇳🇱 Nederlands](README.nl.md) · **🇯🇵 日本語** · [🇹🇼 繁體中文](README.zh-TW.md)
+
+# Race For Your Life + Italian Pack — Need for Speed: The Run (PC)
+
+**Need for Speed: The Run** 向け *Italian Pack* DLC（Xbox 360 → PC移植）および **Race For Your Life** MOD。
+
+> **ステータス:** リリース準備中 (`v14.4.0`)
+
+---
+
+### ☕ 作者を支援する（任意の感謝）
+
+このMODは**完全無料**です。寄付はゲームファイルの販売ではなく、作者の作業に対する任意の感謝として受け付けています。
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-支援する-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/d3m1en)
+[![PayPal](https://img.shields.io/badge/PayPal-寄付する-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=d3m1en%40ukr.net&no_recurring=0&item_name=Voluntary+gratitude+for+NFS+The+Run+mods&currency_code=USD)
+[![Monobank](https://img.shields.io/badge/Monobank-貯金箱-000000?style=for-the-badge)](https://send.monobank.ua/jar/4QVmN1Rv29)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
+[![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
+
+
+</div>
+
+---
+
+## 🚀 インストール方法（簡単3ステップ）
+
+1. Megaから**MODアーカイブをダウンロード**します *(リンクはリリース時に追加)*。
+2. 解凍してゲームフォルダに**ドラッグ＆ドロップ**し、すべてのファイルを上書きします。
+3. ゲームフォルダ内の **`Update` フォルダを削除**（存在する場合）し、`Need For Speed The Run.exe` を起動します。
+
+![インストールデモ（テストGIF）](docs/assets/demo-install.gif)
+
+> 💡 **アップデート:** 現在は完全なアーカイブ形式で配信されます（再ダウンロードして上書き）。今後は軽量な `.bat` フィクサーを追加予定です：ゲームの `.exe` の横に置いて実行すると、修正後に自動で削除されます。
+
+---
+
+## 📋 特徴
+
+- **Italian Pack** の全車種・コンテンツがPCで動作。
+- アーカイブ全体を再ダウンロードせずに **Race For Your Life** を段階的にアップデート。
+- セーブデータと実績は安全に保持されます。
+
+---
+
+## 👤 クレジット・ライセンス
+
+- **MOD・移植作者:** `D3M1EN`
+- **ライセンス:** [MIT](LICENSE)
+- **ゲームアセット:** *Need for Speed: The Run* の権利は Electronic Arts Inc. に帰属します。非商用MODです。

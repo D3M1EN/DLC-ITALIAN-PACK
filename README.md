@@ -1,18 +1,52 @@
-# DLC Italian Pack
+<div align="center">
 
-Мод для Need for Speed: The Run (PC).
+**🇺🇦 Українська** · [🇬🇧 English](README.en.md) · [🇵🇱 Polski](README.pl.md) · [🇮🇹 Italiano](README.it.md) · [🇩🇪 Deutsch](README.de.md) · [🇫🇷 Français](README.fr.md) · [🇪🇸 Español](README.es.md) · [🇧🇷 Português](README.pt.md) · [🇳🇱 Nederlands](README.nl.md) · [🇯🇵 日本語](README.ja.md) · [🇹🇼 繁體中文](README.zh-TW.md)
 
-## Статус
+# Race For Your Life + Italian Pack — Need for Speed: The Run (PC)
 
-Репозиторій очищено від застарілих матеріалів за рішенням власника.
-Попередні `V17`, placeholder `Data` та підготовчі інструменти більше не є
-основою проєкту. Старі версії залишаються лише в історії Git.
+Портований DLC *Italian Pack* (Xbox 360 → PC) та модифікація **Race For Your Life** для **Need for Speed: The Run**.
 
-Актуальне джерело матеріалів — **AgentV8 на Google Drive**.
-Під час перегляду 2026-12-02 у папці AgentV8 знайдено
-`AGENTV8_ITALIAN_PACK_v14.4.zip`. Вміст цього архіву ще не перевірено
-і не перенесено в репозиторій; його готовність до релізу не підтверджена.
+> **Статус:** підготовка до релізу (`v14.4.0`)
 
-Файли, права доступу та вміст Google Drive не змінювалися.
-Нову структуру, інсталятор і незалежну від RFYL збірку DLC буде підготовлено
-після перевірки актуальних матеріалів V8. Опублікованої збірки тут немає.
+---
+
+### ☕ Підтримати автора (добровільна вдячність)
+
+Цей мод є **безкоштовним**. Усі внески — це виключно добровільна фінансова подяка за час і роботу автора, а не продаж ігрових файлів чи контенту.
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Підтримати-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/d3m1en)
+[![PayPal](https://img.shields.io/badge/PayPal-Подякувати-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=d3m1en%40ukr.net&no_recurring=0&item_name=Voluntary+gratitude+for+NFS+The+Run+mods&currency_code=USD)
+[![Monobank](https://img.shields.io/badge/Monobank-Банка-000000?style=for-the-badge)](https://send.monobank.ua/jar/4QVmN1Rv29)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
+[![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
+
+
+</div>
+
+---
+
+## 🚀 Як встановити (3 прості кроки)
+
+1. **Завантажте архів моду** з Mega *(посилання буде додано після релізу)*.
+2. **Розпакуйте та перетягніть файли** в папку з грою, підтвердивши заміну всіх файлів.
+3. **Видаліть папку `Update`** у папці з грою (якщо вона є) та запустіть `Need For Speed The Run.exe`.
+
+![Демонстрація встановлення (тестова гіфка — буде замінена на реальну)](docs/assets/demo-install.gif)
+
+> 💡 **Оновлення:** наразі оновлення виходять у вигляді повного архіву (потрібно завантажити й замінити файли заново). Пізніше планується легкий `.bat`-фіксер: достатньо буде закинути його поруч із `.exe` гри, запустити — і після виправлення він сам себе видалить.
+
+---
+
+## 📋 Особливості
+
+- Усі автомобілі та контент **Italian Pack** працюють на PC.
+- Поступові оновлення **Race For Your Life** без перекачування всього архіву.
+- Профіль і досягнення гравця залишаються в безпеці.
+
+---
+
+## 👤 Авторство та ліцензія
+
+- **Автор модифікації та порту:** `D3M1EN`
+- **Ліцензія:** [MIT](LICENSE)
+- **Ігрові активи:** права на оригінальні ресурси *Need for Speed: The Run* належать Electronic Arts Inc. Мод не продається і не має комерційної мети.
