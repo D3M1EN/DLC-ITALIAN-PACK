@@ -8,16 +8,12 @@
 
 A port of the *Italian Pack* DLC from Xbox 360 to PC for **Need for Speed: The Run**.
 
-
-
-
 ## Community Patch 1.2.0
 
 This is a community patch for **Need for Speed: The Run PC version 1.1**. It adds DLC content not included in the PC release: Italian cars and related races, plus additional events, playlists, and reward routes. It also includes the Dr Pepper Challenge Card with three events and tiered rewards, as a thematic companion to the Old Spice Challenge Card.
 
 - Author-added text has been reviewed to match the English meaning in the available language packs. A Portuguese pack is not included.
 - Complete Community Patch 1.2.0 package for PC game version 1.1.
-
 
 [**Detailed v1.2.0 changes and download**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
@@ -33,7 +29,6 @@ This mod is free. Voluntary contributions are a way to thank the author for the 
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
 [![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
 
-
 </div>
 
 ---
@@ -43,8 +38,6 @@ This mod is free. Voluntary contributions are a way to thank the author for the 
 1. [**Download Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0).
 2. **Extract the archive and copy its contents into the game folder, replacing files when prompted.**
 3. **Launch `Need For Speed The Run.exe` and play with Runline online features.**
-
-
 
 ---
 
@@ -58,6 +51,7 @@ This mod is free. Voluntary contributions are a way to thank the author for the 
   - **Challenge Series:** *Italian Challenges* (5 races), *Italy vs. The World* (5 races), and *Dr Pepper Challenge* (3 events), plus the separate *Signature Edition* and *Signature vs. NFS* sets.
   - **Multiplayer playlists:** *Italian Motor Racing* and *Weekly Featured Playlists*.
   - **Profile:** additional customization items.
+
 ---
 
 ## 🐛 Report a Bug

@@ -10,8 +10,6 @@
 
 > **ステータス:** リリース (`v1`)
 
-
-
 ## コミュニティパッチ 1.2.0
 
 これは **Need for Speed: The Run PC版 1.1** 向けのコミュニティパッチです。PC版に収録されなかったDLCコンテンツとして、イタリア車と関連レースに加え、追加イベント、プレイリスト、報酬獲得ルートを収録しています。また、Old Spice Challenge Cardにテーマを合わせた、3つのイベントと段階別報酬を含むDr Pepper Challenge Cardも追加されます。
@@ -19,7 +17,6 @@
 - 作者が追加したテキストは、利用可能な言語パックで英語の意味に合うよう見直されています。ポルトガル語パックは含まれていません。
 - オンライン進行状況とオンライン報酬の付与は、完全には検証されていません。
 - PC版ゲーム1.1向けのCommunity Patch 1.2.0完全版です。
-
 
 [**v1.2.0の詳細な変更点とダウンロード**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
@@ -35,7 +32,6 @@
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
 [![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
 
-
 </div>
 
 ---
@@ -45,9 +41,6 @@
 1. [**Community Patch 1.2.0 をダウンロード**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)。
 2. **アーカイブを展開し、中身をゲームフォルダーにコピーして、ファイルの置き換えを確認します。**
 3. **`Need For Speed The Run.exe` を起動し、Runline のオンライン機能でプレイします。**
-
-
-
 
 ---
 
@@ -61,6 +54,7 @@
   - **Challenge Series：** *Italian Challenges*（5レース）、*Italy vs. The World*（5レース）、*Dr Pepper Challenge*（3イベント）。別セットとして*Signature Edition*と*Signature vs. NFS*も収録。
   - **マルチプレイのプレイリスト：** *Italian Motor Racing*、*Weekly Featured Playlists*。
   - **プロフィール：** 追加カスタマイズアイテム。
+
 ---
 
 ## 🐛 問題を報告

@@ -8,9 +8,6 @@
 
 Porting del DLC *Italian Pack* da Xbox 360 a PC per **Need for Speed: The Run**.
 
-
-
-
 ## Community Patch 1.2.0
 
 È una patch della community per **Need for Speed: The Run versione PC 1.1**. Aggiunge contenuti DLC assenti nell'edizione PC: auto italiane e relative gare, oltre a eventi, playlist e percorsi ricompensa aggiuntivi. Include anche la carta Dr Pepper Challenge con tre eventi e ricompense a livelli, come complemento tematico alla carta Old Spice Challenge.
@@ -18,7 +15,6 @@ Porting del DLC *Italian Pack* da Xbox 360 a PC per **Need for Speed: The Run**.
 - I testi aggiunti dall'autore sono stati revisionati per allinearli al significato inglese nei pacchetti lingua disponibili. Il pacchetto portoghese non è incluso.
 - La progressione online e l'assegnazione delle ricompense online non sono state verificate completamente.
 - Pacchetto completo Community Patch 1.2.0 per la versione PC 1.1 del gioco.
-
 
 [**Modifiche dettagliate v1.2.0 e download**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
@@ -34,7 +30,6 @@ Questa mod è gratuita. I contributi volontari sono un ringraziamento all’auto
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
 [![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
 
-
 </div>
 
 ---
@@ -44,9 +39,6 @@ Questa mod è gratuita. I contributi volontari sono un ringraziamento all’auto
 1. [**Scarica Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0).
 2. **Estrai l’archivio e copia il contenuto nella cartella del gioco, confermando la sostituzione dei file.**
 3. **Avvia `Need For Speed The Run.exe` e gioca con le funzioni online di Runline.**
-
-
-
 
 ---
 
@@ -60,6 +52,7 @@ Questa mod è gratuita. I contributi volontari sono un ringraziamento all’auto
   - **Challenge Series:** *Italian Challenges* (5 gare), *Italy vs. The World* (5 gare) e *Dr Pepper Challenge* (3 eventi), oltre ai set separati *Signature Edition* e *Signature vs. NFS*.
   - **Playlist multigiocatore:** *Italian Motor Racing* e *Weekly Featured Playlists*.
   - **Profilo:** elementi aggiuntivi di personalizzazione.
+
 ---
 
 ## 🐛 Segnala un problema

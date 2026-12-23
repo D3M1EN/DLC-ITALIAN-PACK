@@ -8,16 +8,12 @@
 
 DLC *Italian Pack* portado de Xbox 360 a PC para **Need for Speed: The Run**.
 
-
-
-
 ## Parche comunitario 1.2.0
 
 Este es un parche de la comunidad para **Need for Speed: The Run versión 1.1 para PC**. Añade contenido DLC que no se incluyó en la versión de PC: coches italianos y sus carreras, además de eventos, listas de carreras y rutas de recompensas adicionales. También incluye la tarjeta Dr Pepper Challenge, con tres eventos y recompensas por niveles, como complemento temático de la tarjeta Old Spice Challenge.
 
 - Se revisaron los textos añadidos por el autor para que su significado coincida con el inglés en los paquetes de idioma disponibles. No se incluye un paquete en portugués.
 - Paquete completo de Community Patch 1.2.0 para la versión 1.1 del juego en PC.
-
 
 [**Cambios detallados de la v1.2.0 y descarga**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
@@ -33,7 +29,6 @@ Este mod es gratuito. Las contribuciones voluntarias agradecen al autor el traba
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
 [![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
 
-
 </div>
 
 ---
@@ -43,9 +38,6 @@ Este mod es gratuito. Las contribuciones voluntarias agradecen al autor el traba
 1. [**Descargar Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0).
 2. **Extrae el archivo y copia su contenido en la carpeta del juego. Confirma el reemplazo de los archivos cuando se solicite.**
 3. **Ejecuta `Need For Speed The Run.exe` y juega con las funciones en línea de Runline.**
-
-
-
 
 ---
 
@@ -59,6 +51,7 @@ Este mod es gratuito. Las contribuciones voluntarias agradecen al autor el traba
   - **Challenge Series:** *Italian Challenges* (5 carreras), *Italy vs. The World* (5 carreras) y *Dr Pepper Challenge* (3 eventos), además de los conjuntos separados *Signature Edition* y *Signature vs. NFS*.
   - **Listas multijugador:** *Italian Motor Racing* y *Weekly Featured Playlists*.
   - **Perfil:** artículos adicionales de personalización.
+
 ---
 
 ## 🐛 Informar de un problema

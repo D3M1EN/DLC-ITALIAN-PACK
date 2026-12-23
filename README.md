@@ -8,9 +8,6 @@
 
 Порт DLC *Italian Pack* з Xbox 360 на PC для **Need for Speed: The Run**.
 
-
-
-
 ## Community-патч 1.2.0
 
 Це спільнотний патч для PC-версії **Need for Speed: The Run 1.1**. Він додає DLC-вміст, якого не було у виданні для PC: італійські автомобілі та пов’язані з ними гонки, а також інші події, плейлисти й шляхи отримання нагород. До складу входить картка Dr Pepper Challenge із трьома подіями та нагородами за рівнями — тематичне доповнення до Old Spice Challenge Card.
@@ -35,7 +32,6 @@
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
 [![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
 
-
 </div>
 
 ---
@@ -45,8 +41,6 @@
 1. [**Завантажити архів Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0).
 2. **Розпакуйте архів і скопіюйте його вміст до папки гри, підтвердивши заміну файлів.**
 3. **Запустіть `Need For Speed The Run.exe` і грайте з онлайн-функціями Runline.**
-
-
 
 ---
 
@@ -60,6 +54,7 @@
   - **Challenge Series:** *Italian Challenges* (5 гонок), *Italy vs. The World* (5 гонок) та *Dr Pepper Challenge* (3 події); також окремі набори *Signature Edition* і *Signature vs. NFS*.
   - **Мультиплеєрні плейлисти:** *Italian Motor Racing* та *Weekly Featured Playlists*.
   - **Профіль:** додаткові предмети персоналізації.
+
 ---
 
 ## 🐛 Повідомити про помилку

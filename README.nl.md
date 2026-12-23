@@ -8,9 +8,6 @@
 
 Port van de *Italian Pack*-DLC van Xbox 360 naar pc voor **Need for Speed: The Run**.
 
-
-
-
 ## Communitypatch 1.2.0
 
 Dit is een communitypatch voor **Need for Speed: The Run pc-versie 1.1**. De patch voegt DLC-inhoud toe die ontbrak in de pc-versie: Italiaanse auto's en bijbehorende races, plus extra evenementen, playlists en beloningsroutes. Ook bevat hij de Dr Pepper Challenge Card met drie evenementen en beloningen per niveau, als thematische aanvulling op de Old Spice Challenge Card.
@@ -35,7 +32,6 @@ Deze mod is gratis. Vrijwillige bijdragen zijn een bedankje aan de auteur voor h
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/s8V8eYvYH)
 [![YouTube](https://img.shields.io/badge/YouTube-Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLXJZK5D5GEDgw-JAb8fi99Cz1ervvO9R5)
 
-
 </div>
 
 ---
@@ -45,8 +41,6 @@ Deze mod is gratis. Vrijwillige bijdragen zijn een bedankje aan de auteur voor h
 1. [**Download Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0).
 2. **Pak het archief uit en kopieer de inhoud naar de gamemap. Bevestig dat bestanden mogen worden vervangen.**
 3. **Start `Need For Speed The Run.exe` en speel met de onlinefuncties van Runline.**
-
-
 
 ---
 
@@ -60,6 +54,7 @@ Deze mod is gratis. Vrijwillige bijdragen zijn een bedankje aan de auteur voor h
   - **Challenge Series:** *Italian Challenges* (5 races), *Italy vs. The World* (5 races) en *Dr Pepper Challenge* (3 evenementen), plus de aparte sets *Signature Edition* en *Signature vs. NFS*.
   - **Multiplayer-playlists:** *Italian Motor Racing* en *Weekly Featured Playlists*.
   - **Profiel:** extra aanpassingsitems.
+
 ---
 
 ## 🐛 Een probleem melden
