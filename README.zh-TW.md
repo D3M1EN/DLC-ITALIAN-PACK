@@ -8,9 +8,18 @@
 
 將 **Need for Speed: The Run** 的 *Italian Pack* DLC 從 Xbox 360 移植至 PC。
 
-> **狀態：** 正式發布 (`v1`)
 
-> ⚠️ **重要 — 這是 v1，首個正式版本。** 可能出現存檔相關問題，且英文以外的語言文字可能有錯誤。若您在意這些問題，請等待修正後的版本，該版本將不再包含這些問題。
+
+
+## 社群修補程式 1.2.0
+
+這是為 **Need for Speed: The Run PC 1.1 版**製作的社群修補程式。它加入 PC 版未收錄的 DLC 內容，包括義大利車款及相關賽事，以及其他活動、賽事清單與獎勵解鎖途徑。另加入 Dr Pepper Challenge Card，包含三場活動與分級獎勵，作為 Old Spice Challenge Card 的主題搭配。
+
+- 作者新增的文字已檢查並修訂，讓可用語言套件中的意思與英文一致。不包含葡萄牙文語言套件。
+- 這是適用於 PC 遊戲 1.1 版的完整 Community Patch 1.2.0 套件。
+
+
+[**v1.2.0 詳細變更與下載**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 
@@ -31,12 +40,11 @@
 
 ## 🚀 安裝教學（簡單 3 步驟）
 
-1. [**下載 Italian Pack DLC 完整壓縮檔**](https://drive.google.com/file/d/17AfQ31rC5cDgx2eQ9HDF1MriIBXNUDQC/view).
-2. **解壓縮並拖曳檔案**至遊戲資料夾，確認覆蓋所有檔案。
-3. **啟動 `Need For Speed The Run.exe`。**
+1. [**下載 Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)。
+2. **解壓縮封存檔，將內容複製到遊戲資料夾，並確認取代檔案。**
+3. **啟動 `Need For Speed The Run.exe`，即可使用 Runline 線上功能遊玩。**
 
 
-> 💡 **更新：** 目前安裝或更新都必須下載完整壓縮檔，尚無部分更新程式。未來的小型修正可能以輕量 `.cmd` 檔案提供，免去重新下載整個檔案。
 
 ---
 
@@ -47,7 +55,7 @@
 - **Italian Pack DLC 內容：**
   - **Driver Level 上限：** 從 30 提升至 40。本版本將玩家等級設定至 **51**。
   - **車款：** 7 輛標準車、4 輛 Signature Edition、4 輛 *Need for Speed* Edition：Alfa Romeo 8C Competizione（Stock、Need for Speed、「Serpent」）；Lamborghini Diablo SV（Stock、Need for Speed、「Sunspot」）；Lamborghini Gallardo LP 570-4 Superleggera（Stock、「Criminal」）；Lancia Delta HF Integrale Evoluzione II（Stock、「Mud」、Need for Speed）；Maserati GranTurismo MC Stradale（Stock、Need for Speed、「Strade」）；Maserati MC12（Stock）；Pagani Zonda R（Stock）。
-  - **Challenge Series：** 10 場賽事 — *Italian Challenges*（5 場）與 *Italy vs. The World*（5 場）；另有 *Signature Edition* 和 *Signature vs. NFS* 賽事組。
+  - **Challenge Series：** *Italian Challenges*（5 場）、*Italy vs. The World*（5 場）及 *Dr Pepper Challenge*（3 場），另有 *Signature Edition* 與 *Signature vs. NFS* 賽事組。
   - **多人遊戲播放清單：** *Italian Motor Racing* 與 *Weekly Featured Playlists*。
   - **個人檔案：** 額外自訂項目。
 ---
@@ -61,6 +69,7 @@
 ## 👤 作者與授權
 
 - **移植作者：** `D3M1EN`
+- **社群修補程式的改進、最佳化與修正：** `ShifterSc (JayF10001)`
 - **授權：** [MIT](LICENSE) 適用於作者原創程式碼與文件。
 - **遊戲資產：** *Need for Speed: The Run* 與 DLC 的權利屬於各自權利人。本 MOD 免費提供；自願贊助是對作者工作的感謝。
 

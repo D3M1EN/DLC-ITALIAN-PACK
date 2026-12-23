@@ -10,7 +10,18 @@
 
 > **ステータス:** リリース (`v1`)
 
-> ⚠️ **重要 — これは v1、最初のリリースです。** セーブデータに関する問題が発生する可能性があり、英語以外の言語のテキストには誤りが含まれる場合があります。これらが問題になる場合は、これらの問題を修正したバージョンをお待ちください。
+
+
+## コミュニティパッチ 1.2.0
+
+これは **Need for Speed: The Run PC版 1.1** 向けのコミュニティパッチです。PC版に収録されなかったDLCコンテンツとして、イタリア車と関連レースに加え、追加イベント、プレイリスト、報酬獲得ルートを収録しています。また、Old Spice Challenge Cardにテーマを合わせた、3つのイベントと段階別報酬を含むDr Pepper Challenge Cardも追加されます。
+
+- 作者が追加したテキストは、利用可能な言語パックで英語の意味に合うよう見直されています。ポルトガル語パックは含まれていません。
+- オンライン進行状況とオンライン報酬の付与は、完全には検証されていません。
+- PC版ゲーム1.1向けのCommunity Patch 1.2.0完全版です。
+
+
+[**v1.2.0の詳細な変更点とダウンロード**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 
@@ -31,11 +42,10 @@
 
 ## 🚀 インストール方法（簡単3ステップ）
 
-1. [**Italian Pack DLCアーカイブをダウンロード**](https://drive.google.com/file/d/17AfQ31rC5cDgx2eQ9HDF1MriIBXNUDQC/view).
-2. 解凍してゲームフォルダに**ドラッグ＆ドロップ**し、すべてのファイルを上書きします。
-3. **`Need For Speed The Run.exe` を起動します。**
+1. [**Community Patch 1.2.0 をダウンロード**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)。
+2. **アーカイブを展開し、中身をゲームフォルダーにコピーして、ファイルの置き換えを確認します。**
+3. **`Need For Speed The Run.exe` を起動し、Runline のオンライン機能でプレイします。**
 
-> 💡 **アップデート：** 現在、インストールや更新には完全なアーカイブのダウンロードが必要です。差分更新には未対応です。今後、小さな修正は軽量な `.cmd` ファイルで配布する場合があります。
 
 
 
@@ -48,7 +58,7 @@
 - **Italian Pack DLCの内容：**
   - **Driver Level上限：** 30から40に引き上げ。このビルドではプレイヤーレベルを **51** まで設定。
   - **車種：** 標準車7台、Signature Edition 4台、*Need for Speed* Edition 4台。Alfa Romeo 8C Competizione（Stock、Need for Speed、「Serpent」）；Lamborghini Diablo SV（Stock、Need for Speed、「Sunspot」）；Lamborghini Gallardo LP 570-4 Superleggera（Stock、「Criminal」）；Lancia Delta HF Integrale Evoluzione II（Stock、「Mud」、Need for Speed）；Maserati GranTurismo MC Stradale（Stock、Need for Speed、「Strade」）；Maserati MC12（Stock）；Pagani Zonda R（Stock）。
-  - **Challenge Series：** 10イベント — *Italian Challenges*（5レース）と*Italy vs. The World*（5レース）；別セットとして*Signature Edition*と*Signature vs. NFS*。
+  - **Challenge Series：** *Italian Challenges*（5レース）、*Italy vs. The World*（5レース）、*Dr Pepper Challenge*（3イベント）。別セットとして*Signature Edition*と*Signature vs. NFS*も収録。
   - **マルチプレイのプレイリスト：** *Italian Motor Racing*、*Weekly Featured Playlists*。
   - **プロフィール：** 追加カスタマイズアイテム。
 ---
@@ -62,6 +72,7 @@
 ## 👤 クレジット・ライセンス
 
 - **移植作者：** `D3M1EN`
+- **コミュニティパッチの改善・最適化・修正：** `ShifterSc (JayF10001)`
 - **ライセンス：** [MIT](LICENSE) は作者のオリジナルコードとドキュメントに適用されます。
 - **ゲームアセット：** *Need for Speed: The Run* とDLCの権利は各権利者に帰属します。MODは無料で、任意の寄付は作者への感謝です。
 

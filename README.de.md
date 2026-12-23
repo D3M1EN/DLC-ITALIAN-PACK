@@ -8,9 +8,19 @@
 
 Port des *Italian Pack*-DLCs von Xbox 360 auf PC für **Need for Speed: The Run**.
 
-> **Status:** Release (`v1`)
 
-> ⚠️ **Wichtig — dies ist v1, die erste Veröffentlichung.** Probleme mit Spielständen sind möglich, und Texte in anderen Sprachen als Englisch können Fehler enthalten. Wenn das für dich ein Problem ist, warte bitte auf die korrigierte Version, in der diese Probleme nicht auftreten.
+
+
+## Community-Patch 1.2.0
+
+Dies ist ein Community-Patch für **Need for Speed: The Run PC-Version 1.1**. Er ergänzt DLC-Inhalte, die in der PC-Version fehlten: italienische Fahrzeuge und zugehörige Rennen sowie weitere Events, Playlists und Belohnungswege. Außerdem enthält er die Dr Pepper Challenge Card mit drei Events und abgestuften Belohnungen als thematische Ergänzung zur Old Spice Challenge Card.
+
+- Vom Autor hinzugefügte Texte wurden geprüft und in den verfügbaren Sprachpaketen inhaltlich an das Englische angeglichen. Ein portugiesisches Sprachpaket ist nicht enthalten.
+- Online-Fortschritt und die Vergabe von Online-Belohnungen wurden nicht vollständig überprüft.
+- Vollständiges Community-Patch-1.2.0-Paket für die PC-Spielversion 1.1.
+
+
+[**Detaillierte Änderungen zu v1.2.0 und Download**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 
@@ -31,12 +41,11 @@ Diese Mod ist kostenlos. Freiwillige Beiträge sind ein Dank an den Autor für d
 
 ## 🚀 Installation (3 einfache Schritte)
 
-1. [**Italian-Pack-DLC-Archiv herunterladen**](https://drive.google.com/file/d/17AfQ31rC5cDgx2eQ9HDF1MriIBXNUDQC/view).
-2. **Entpacke und ziehe die Dateien** in deinen Spielordner und bestätige das Ersetzen.
-3. **Starte `Need For Speed The Run.exe`.**
+1. [**Community Patch 1.2.0 herunterladen**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0).
+2. **Entpacke das Archiv und kopiere den Inhalt in den Spielordner. Bestätige das Ersetzen der Dateien.**
+3. **Starte `Need For Speed The Run.exe` und spiele mit den Online-Funktionen von Runline.**
 
 
-> 💡 **Updates:** Für Installation und Updates muss derzeit das vollständige Archiv heruntergeladen werden; einen Teil-Updater gibt es noch nicht. Kleine spätere Fehlerbehebungen können als kleine `.cmd`-Dateien erscheinen, damit das Gesamtarchiv nicht erneut heruntergeladen werden muss.
 
 ---
 
@@ -47,7 +56,7 @@ Diese Mod ist kostenlos. Freiwillige Beiträge sind ein Dank an den Autor für d
 - **Inhalt des Italian Pack DLC:**
   - **Driver-Level-Limit:** von 30 auf 40 erhöht. In dieser Version ist das Spielerlevel bis **51** konfiguriert.
   - **Fahrzeuge:** 7 Standardfahrzeuge, 4 Signature Editions und 4 *Need for Speed* Editions: Alfa Romeo 8C Competizione (Stock, Need for Speed, „Serpent“); Lamborghini Diablo SV (Stock, Need for Speed, „Sunspot“); Lamborghini Gallardo LP 570-4 Superleggera (Stock, „Criminal“); Lancia Delta HF Integrale Evoluzione II (Stock, „Mud“, Need for Speed); Maserati GranTurismo MC Stradale (Stock, Need for Speed, „Strade“); Maserati MC12 (Stock); Pagani Zonda R (Stock).
-  - **Challenge Series:** 10 Events — *Italian Challenges* (5 Rennen) und *Italy vs. The World* (5 Rennen); separate Event-Sets *Signature Edition* und *Signature vs. NFS*.
+  - **Challenge Series:** *Italian Challenges* (5 Rennen), *Italy vs. The World* (5 Rennen) und *Dr Pepper Challenge* (3 Events) sowie die separaten Sets *Signature Edition* und *Signature vs. NFS*.
   - **Mehrspieler-Playlists:** *Italian Motor Racing* und *Weekly Featured Playlists*.
   - **Profil:** zusätzliche Anpassungsgegenstände.
 ---
@@ -61,6 +70,7 @@ Prüfe zuerst die [vorhandenen Issues](../../issues), ob das Problem bereits gem
 ## 👤 Autor & Lizenz
 
 - **Port-Autor:** `D3M1EN`
+- **Verbesserungen, Optimierung und Fehlerbehebungen am Community-Patch:** `ShifterSc (JayF10001)`
 - **Lizenz:** [MIT](LICENSE) gilt für den ursprünglichen Code und die Dokumentation des Autors.
 - **Spielinhalte:** Die Rechte an *Need for Speed: The Run* und dem DLC liegen bei den jeweiligen Rechteinhabern. Die Mod ist kostenlos; freiwillige Beiträge sind ein Dank an den Autor.
 

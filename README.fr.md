@@ -8,9 +8,19 @@
 
 Portage du DLC *Italian Pack* de Xbox 360 vers PC pour **Need for Speed: The Run**.
 
-> **Statut :** version (`v1`)
 
-> ⚠️ **Important — ceci est la v1, la première version.** Des problèmes de sauvegarde sont possibles, et les textes dans d'autres langues que l'anglais peuvent contenir des erreurs. Si cela vous pose problème, veuillez attendre la version corrigée, qui ne présentera pas ces problèmes.
+
+
+## Patch communautaire 1.2.0
+
+Ce patch communautaire est destiné à **Need for Speed: The Run sur PC, version 1.1**. Il ajoute des contenus DLC absents de la version PC : les voitures italiennes et les courses associées, ainsi que d'autres événements, playlists et parcours de récompenses. Il comprend également la carte Dr Pepper Challenge, avec trois épreuves et des récompenses par paliers, en complément thématique de la carte Old Spice Challenge.
+
+- Les textes ajoutés par l'auteur ont été révisés afin de respecter le sens anglais dans les packs de langue disponibles. Aucun pack portugais n'est inclus.
+- La progression en ligne et l'attribution des récompenses en ligne n'ont pas été entièrement vérifiées.
+- Package complet Community Patch 1.2.0 pour la version PC 1.1 du jeu.
+
+
+[**Modifications détaillées de la v1.2.0 et téléchargement**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 
@@ -31,11 +41,10 @@ Ce mod est gratuit. Les contributions volontaires remercient l’auteur pour le 
 
 ## 🚀 Installation (3 étapes simples)
 
-1. [**Télécharger l’archive du DLC Italian Pack**](https://drive.google.com/file/d/17AfQ31rC5cDgx2eQ9HDF1MriIBXNUDQC/view).
-2. **Extrayez et glissez-déposez** les fichiers dans le dossier du jeu en remplaçant les fichiers existants.
-3. **Lancez `Need For Speed The Run.exe`.**
+1. [**Télécharger Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0).
+2. **Extrayez l’archive et copiez son contenu dans le dossier du jeu en confirmant le remplacement des fichiers.**
+3. **Lancez `Need For Speed The Run.exe` et jouez avec les fonctions en ligne de Runline.**
 
-> 💡 **Mises à jour :** l’installation et les mises à jour nécessitent actuellement le téléchargement de l’archive complète (environ **15 Go**) ; il n’existe pas encore de mise à jour partielle. De petits correctifs pourront être proposés plus tard sous forme de fichiers `.cmd` légers.
 
 
 
@@ -48,7 +57,7 @@ Ce mod est gratuit. Les contributions volontaires remercient l’auteur pour le 
 - **Contenu du DLC Italian Pack :**
   - **Limite de Driver Level :** augmentée de 30 à 40. Cette version configure le niveau du joueur jusqu’à **51**.
   - **Voitures :** 7 modèles de série, 4 Signature Edition et 4 *Need for Speed* Edition : Alfa Romeo 8C Competizione (Stock, Need for Speed, « Serpent ») ; Lamborghini Diablo SV (Stock, Need for Speed, « Sunspot ») ; Lamborghini Gallardo LP 570-4 Superleggera (Stock, « Criminal ») ; Lancia Delta HF Integrale Evoluzione II (Stock, « Mud », Need for Speed) ; Maserati GranTurismo MC Stradale (Stock, Need for Speed, « Strade ») ; Maserati MC12 (Stock) ; Pagani Zonda R (Stock).
-  - **Challenge Series :** 10 épreuves — *Italian Challenges* (5 courses) et *Italy vs. The World* (5 courses) ; ensembles distincts *Signature Edition* et *Signature vs. NFS*.
+  - **Challenge Series :** *Italian Challenges* (5 courses), *Italy vs. The World* (5 courses) et *Dr Pepper Challenge* (3 épreuves), ainsi que les ensembles séparés *Signature Edition* et *Signature vs. NFS*.
   - **Playlists multijoueur :** *Italian Motor Racing* et *Weekly Featured Playlists*.
   - **Profil :** éléments de personnalisation supplémentaires.
 ---
@@ -62,6 +71,7 @@ Consultez d’abord les [issues existants](../../issues) pour vérifier si le pr
 ## 👤 Crédits et licence
 
 - **Auteur du portage :** `D3M1EN`
+- **Améliorations, optimisation et corrections du patch communautaire :** `ShifterSc (JayF10001)`
 - **Licence :** [MIT](LICENSE) couvre le code original et la documentation de l’auteur.
 - **Ressources du jeu :** les droits sur *Need for Speed: The Run* et son DLC appartiennent à leurs titulaires respectifs. Le mod est gratuit ; les contributions volontaires remercient l’auteur.
 
