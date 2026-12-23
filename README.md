@@ -4,21 +4,28 @@
 
 ![Italian Pack DLC — Need for Speed: The Run](cover.jpg)
 
-# Italian Pack DLC — Need for Speed: The Run (PC)
+# 🏁 Italian Pack DLC — Need for Speed: The Run (PC)
 
 Порт DLC *Italian Pack* з Xbox 360 на PC для **Need for Speed: The Run**.
 
-## Community-патч 1.2.0
+✨ 🇮🇹 *Повний Italian Pack на PC — авто, гонки та події Xbox 360* ✨
 
-Це спільнотний патч для PC-версії **Need for Speed: The Run 1.1**. Він додає DLC-вміст, якого не було у виданні для PC: італійські автомобілі та пов’язані з ними гонки, а також інші події, плейлисти й шляхи отримання нагород. До складу входить картка Dr Pepper Challenge із трьома подіями та нагородами за рівнями — тематичне доповнення до Old Spice Challenge Card.
+[![Community Patch](https://img.shields.io/badge/Community%20Patch-v1.2.0-FF5E5B?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0) [![Need for Speed: The Run](https://img.shields.io/badge/NFS%3A%20The%20Run-PC%201.1-181717?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK) [![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge)](LICENSE)
 
-- Авторські тексти переглянуто, щоб їхній зміст відповідав англійському в доступних мовних пакетах. Португальського пакета немає.
-- Онлайн-прогрес і видачу онлайн-нагород перевірено не повністю.
-- Повний пакет Community Patch 1.2.0 для PC-версії гри 1.1.
+[⬇️ **Завантажити Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
-**Встановлення:** розпакуйте вміст архіву до папки гри, об’єднавши папки та замінивши лише файли, що входять до пакета. Не замінюйте інші файли гри.
+## 🆕 Community-патч 1.2.0
 
-[**Детальний опис змін v1.2.0 та завантаження**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
+> [!NOTE]
+> Це спільнотний патч для PC-версії **Need for Speed: The Run 1.1**. Він додає DLC-вміст, якого не було у виданні для PC: італійські автомобілі та пов’язані з ними гонки, а також інші події, плейлисти й шляхи отримання нагород. До складу входить картка Dr Pepper Challenge із трьома подіями та нагородами за рівнями — тематичне доповнення до Old Spice Challenge Card.
+
+- ✅ Авторські тексти переглянуто, щоб їхній зміст відповідав англійському в доступних мовних пакетах. Португальського пакета немає.
+- ⚠️ Онлайн-прогрес і видачу онлайн-нагород перевірено не повністю.
+- 📦 Повний пакет Community Patch 1.2.0 для PC-версії гри 1.1.
+
+📥 **Встановлення:** розпакуйте вміст архіву до папки гри, об’єднавши папки та замінивши лише файли, що входять до пакета. Не замінюйте інші файли гри.
+
+[⬇️ **Детальний опис змін v1.2.0 та завантаження**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 

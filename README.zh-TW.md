@@ -4,18 +4,25 @@
 
 ![Italian Pack DLC — Need for Speed: The Run](cover.jpg)
 
-# Italian Pack DLC — Need for Speed: The Run (PC)
+# 🏁 Italian Pack DLC — Need for Speed: The Run (PC)
 
 將 **Need for Speed: The Run** 的 *Italian Pack* DLC 從 Xbox 360 移植至 PC。
 
-## 社群修補程式 1.2.0
+✨ 🇮🇹 *完整 Italian Pack 登陸 PC — Xbox 360 的車款、賽事與活動全收錄* ✨
 
-這是為 **Need for Speed: The Run PC 1.1 版**製作的社群修補程式。它加入 PC 版未收錄的 DLC 內容，包括義大利車款及相關賽事，以及其他活動、賽事清單與獎勵解鎖途徑。另加入 Dr Pepper Challenge Card，包含三場活動與分級獎勵，作為 Old Spice Challenge Card 的主題搭配。
+[![Community Patch](https://img.shields.io/badge/Community%20Patch-v1.2.0-FF5E5B?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0) [![Need for Speed: The Run](https://img.shields.io/badge/NFS%3A%20The%20Run-PC%201.1-181717?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK) [![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge)](LICENSE)
 
-- 作者新增的文字已檢查並修訂，讓可用語言套件中的意思與英文一致。不包含葡萄牙文語言套件。
-- 這是適用於 PC 遊戲 1.1 版的完整 Community Patch 1.2.0 套件。
+[⬇️ **下載 Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
-[**v1.2.0 詳細變更與下載**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
+## 🆕 社群修補程式 1.2.0
+
+> [!NOTE]
+> 這是為 **Need for Speed: The Run PC 1.1 版**製作的社群修補程式。它加入 PC 版未收錄的 DLC 內容，包括義大利車款及相關賽事，以及其他活動、賽事清單與獎勵解鎖途徑。另加入 Dr Pepper Challenge Card，包含三場活動與分級獎勵，作為 Old Spice Challenge Card 的主題搭配。
+
+- ✅ 作者新增的文字已檢查並修訂，讓可用語言套件中的意思與英文一致。不包含葡萄牙文語言套件。
+- 📦 這是適用於 PC 遊戲 1.1 版的完整 Community Patch 1.2.0 套件。
+
+[⬇️ **v1.2.0 詳細變更與下載**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 

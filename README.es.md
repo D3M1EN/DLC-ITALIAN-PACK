@@ -4,18 +4,25 @@
 
 ![Italian Pack DLC — Need for Speed: The Run](cover.jpg)
 
-# Italian Pack DLC — Need for Speed: The Run (PC)
+# 🏁 Italian Pack DLC — Need for Speed: The Run (PC)
 
 DLC *Italian Pack* portado de Xbox 360 a PC para **Need for Speed: The Run**.
 
-## Parche comunitario 1.2.0
+✨ 🇮🇹 *El Italian Pack completo en PC — coches, carreras y eventos de Xbox 360* ✨
 
-Este es un parche de la comunidad para **Need for Speed: The Run versión 1.1 para PC**. Añade contenido DLC que no se incluyó en la versión de PC: coches italianos y sus carreras, además de eventos, listas de carreras y rutas de recompensas adicionales. También incluye la tarjeta Dr Pepper Challenge, con tres eventos y recompensas por niveles, como complemento temático de la tarjeta Old Spice Challenge.
+[![Community Patch](https://img.shields.io/badge/Community%20Patch-v1.2.0-FF5E5B?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0) [![Need for Speed: The Run](https://img.shields.io/badge/NFS%3A%20The%20Run-PC%201.1-181717?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK) [![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge)](LICENSE)
 
-- Se revisaron los textos añadidos por el autor para que su significado coincida con el inglés en los paquetes de idioma disponibles. No se incluye un paquete en portugués.
-- Paquete completo de Community Patch 1.2.0 para la versión 1.1 del juego en PC.
+[⬇️ **Descargar Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
-[**Cambios detallados de la v1.2.0 y descarga**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
+## 🆕 Parche comunitario 1.2.0
+
+> [!NOTE]
+> Este es un parche de la comunidad para **Need for Speed: The Run versión 1.1 para PC**. Añade contenido DLC que no se incluyó en la versión de PC: coches italianos y sus carreras, además de eventos, listas de carreras y rutas de recompensas adicionales. También incluye la tarjeta Dr Pepper Challenge, con tres eventos y recompensas por niveles, como complemento temático de la tarjeta Old Spice Challenge.
+
+- ✅ Se revisaron los textos añadidos por el autor para que su significado coincida con el inglés en los paquetes de idioma disponibles. No se incluye un paquete en portugués.
+- 📦 Paquete completo de Community Patch 1.2.0 para la versión 1.1 del juego en PC.
+
+[⬇️ **Cambios detallados de la v1.2.0 y descarga**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 

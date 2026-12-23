@@ -4,18 +4,25 @@
 
 ![Italian Pack DLC — Need for Speed: The Run](cover.jpg)
 
-# Italian Pack DLC — Need for Speed: The Run (PC)
+# 🏁 Italian Pack DLC — Need for Speed: The Run (PC)
 
 A port of the *Italian Pack* DLC from Xbox 360 to PC for **Need for Speed: The Run**.
 
-## Community Patch 1.2.0
+✨ 🇮🇹 *The full Italian Pack on PC — cars, races & events from Xbox 360* ✨
 
-This is a community patch for **Need for Speed: The Run PC version 1.1**. It adds DLC content not included in the PC release: Italian cars and related races, plus additional events, playlists, and reward routes. It also includes the Dr Pepper Challenge Card with three events and tiered rewards, as a thematic companion to the Old Spice Challenge Card.
+[![Community Patch](https://img.shields.io/badge/Community%20Patch-v1.2.0-FF5E5B?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0) [![Need for Speed: The Run](https://img.shields.io/badge/NFS%3A%20The%20Run-PC%201.1-181717?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK) [![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge)](LICENSE)
 
-- Author-added text has been reviewed to match the English meaning in the available language packs. A Portuguese pack is not included.
-- Complete Community Patch 1.2.0 package for PC game version 1.1.
+[⬇️ **Download Community Patch 1.2.0**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
-[**Detailed v1.2.0 changes and download**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
+## 🆕 Community Patch 1.2.0
+
+> [!NOTE]
+> This is a community patch for **Need for Speed: The Run PC version 1.1**. It adds DLC content not included in the PC release: Italian cars and related races, plus additional events, playlists, and reward routes. It also includes the Dr Pepper Challenge Card with three events and tiered rewards, as a thematic companion to the Old Spice Challenge Card.
+
+- ✅ Author-added text has been reviewed to match the English meaning in the available language packs. A Portuguese pack is not included.
+- 📦 Complete Community Patch 1.2.0 package for PC game version 1.1.
+
+[⬇️ **Detailed v1.2.0 changes and download**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 

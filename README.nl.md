@@ -4,21 +4,28 @@
 
 ![Italian Pack DLC — Need for Speed: The Run](cover.jpg)
 
-# Italian Pack DLC — Need for Speed: The Run (PC)
+# 🏁 Italian Pack DLC — Need for Speed: The Run (PC)
 
 Port van de *Italian Pack*-DLC van Xbox 360 naar pc voor **Need for Speed: The Run**.
 
-## Communitypatch 1.2.0
+✨ 🇮🇹 *Het volledige Italian Pack op pc — auto's, races en evenementen van Xbox 360* ✨
 
-Dit is een communitypatch voor **Need for Speed: The Run pc-versie 1.1**. De patch voegt DLC-inhoud toe die ontbrak in de pc-versie: Italiaanse auto's en bijbehorende races, plus extra evenementen, playlists en beloningsroutes. Ook bevat hij de Dr Pepper Challenge Card met drie evenementen en beloningen per niveau, als thematische aanvulling op de Old Spice Challenge Card.
+[![Community Patch](https://img.shields.io/badge/Community%20Patch-v1.2.0-FF5E5B?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0) [![Need for Speed: The Run](https://img.shields.io/badge/NFS%3A%20The%20Run-PC%201.1-181717?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK) [![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge)](LICENSE)
 
-- Door de auteur toegevoegde teksten zijn gecontroleerd en afgestemd op de Engelse betekenis in de beschikbare taalpakketten. Een Portugees taalpakket is niet inbegrepen.
-- Online voortgang en het uitdelen van online beloningen zijn niet volledig getest.
-- Het complete Community Patch 1.2.0-pakket voor gameversie 1.1 op pc.
+[⬇️ **Community Patch 1.2.0 downloaden**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
-**Installatie:** pak de inhoud van het archief uit in de gamemap, voeg mappen samen en vervang alleen bestanden die bij het pakket horen. Vervang geen andere gamebestanden.
+## 🆕 Communitypatch 1.2.0
 
-[**Uitgebreide wijzigingen van v1.2.0 en download**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
+> [!NOTE]
+> Dit is een communitypatch voor **Need for Speed: The Run pc-versie 1.1**. De patch voegt DLC-inhoud toe die ontbrak in de pc-versie: Italiaanse auto's en bijbehorende races, plus extra evenementen, playlists en beloningsroutes. Ook bevat hij de Dr Pepper Challenge Card met drie evenementen en beloningen per niveau, als thematische aanvulling op de Old Spice Challenge Card.
+
+- ✅ Door de auteur toegevoegde teksten zijn gecontroleerd en afgestemd op de Engelse betekenis in de beschikbare taalpakketten. Een Portugees taalpakket is niet inbegrepen.
+- ⚠️ Online voortgang en het uitdelen van online beloningen zijn niet volledig getest.
+- 📦 Het complete Community Patch 1.2.0-pakket voor gameversie 1.1 op pc.
+
+📥 **Installatie:** pak de inhoud van het archief uit in de gamemap, voeg mappen samen en vervang alleen bestanden die bij het pakket horen. Vervang geen andere gamebestanden.
+
+[⬇️ **Uitgebreide wijzigingen van v1.2.0 en download**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 

@@ -4,21 +4,26 @@
 
 ![Italian Pack DLC — Need for Speed: The Run](cover.jpg)
 
-# Italian Pack DLC — Need for Speed: The Run (PC)
+# 🏁 Italian Pack DLC — Need for Speed: The Run (PC)
 
 **Need for Speed: The Run** 向けに、*Italian Pack* DLCをXbox 360からPCへ移植しました。
 
-> **ステータス:** リリース (`v1`)
+✨ 🇮🇹 *Xbox 360 の Italian Pack を PC へ完全移植 — 車・レース・イベントを収録* ✨
 
-## コミュニティパッチ 1.2.0
+[![Community Patch](https://img.shields.io/badge/Community%20Patch-v1.2.0-FF5E5B?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0) [![Need for Speed: The Run](https://img.shields.io/badge/NFS%3A%20The%20Run-PC%201.1-181717?style=for-the-badge)](https://github.com/D3M1EN/DLC-ITALIAN-PACK) [![License](https://img.shields.io/badge/License-MIT-2EA043?style=for-the-badge)](LICENSE)
 
-これは **Need for Speed: The Run PC版 1.1** 向けのコミュニティパッチです。PC版に収録されなかったDLCコンテンツとして、イタリア車と関連レースに加え、追加イベント、プレイリスト、報酬獲得ルートを収録しています。また、Old Spice Challenge Cardにテーマを合わせた、3つのイベントと段階別報酬を含むDr Pepper Challenge Cardも追加されます。
+[⬇️ **Community Patch 1.2.0 をダウンロード**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
-- 作者が追加したテキストは、利用可能な言語パックで英語の意味に合うよう見直されています。ポルトガル語パックは含まれていません。
-- オンライン進行状況とオンライン報酬の付与は、完全には検証されていません。
-- PC版ゲーム1.1向けのCommunity Patch 1.2.0完全版です。
+## 🆕 コミュニティパッチ 1.2.0
 
-[**v1.2.0の詳細な変更点とダウンロード**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
+> [!NOTE]
+> これは **Need for Speed: The Run PC版 1.1** 向けのコミュニティパッチです。PC版に収録されなかったDLCコンテンツとして、イタリア車と関連レースに加え、追加イベント、プレイリスト、報酬獲得ルートを収録しています。また、Old Spice Challenge Cardにテーマを合わせた、3つのイベントと段階別報酬を含むDr Pepper Challenge Cardも追加されます。
+
+- ✅ 作者が追加したテキストは、利用可能な言語パックで英語の意味に合うよう見直されています。ポルトガル語パックは含まれていません。
+- ⚠️ オンライン進行状況とオンライン報酬の付与は、完全には検証されていません。
+- 📦 PC版ゲーム1.1向けのCommunity Patch 1.2.0完全版です。
+
+[⬇️ **v1.2.0の詳細な変更点とダウンロード**](https://github.com/D3M1EN/DLC-ITALIAN-PACK/releases/tag/v1.2.0)
 
 ---
 
