@@ -56,7 +56,7 @@ Deze mod is gratis. Vrijwillige bijdragen zijn een bedankje aan de auteur voor h
 ![Italian Pack DLC in Need for Speed: The Run](features.jpg)
 
 - **Inhoud van het Italian Pack DLC:**
-  - **Driver Level-limiet:** verhoogd van 30 naar 40. Deze versie stelt het spelersniveau in tot **51**.
+  - **Driver Level-limiet:** verhoogd van 30 naar 40.
   - **Auto’s:** 7 standaardauto’s, 4 Signature Editions en 4 *Need for Speed* Editions: Alfa Romeo 8C Competizione (Stock, Need for Speed, “Serpent”); Lamborghini Diablo SV (Stock, Need for Speed, “Sunspot”); Lamborghini Gallardo LP 570-4 Superleggera (Stock, “Criminal”); Lancia Delta HF Integrale Evoluzione II (Stock, “Mud”, Need for Speed); Maserati GranTurismo MC Stradale (Stock, Need for Speed, “Strade”); Maserati MC12 (Stock); Pagani Zonda R (Stock).
   - **Challenge Series:** *Italian Challenges* (5 races), *Italy vs. The World* (5 races) en *Dr Pepper Challenge* (3 evenementen), plus de aparte sets *Signature Edition* en *Signature vs. NFS*.
   - **Multiplayer-playlists:** *Italian Motor Racing* en *Weekly Featured Playlists*.
@@ -76,5 +76,3 @@ Bekijk eerst de [bestaande issues](../../issues) om te zien of het probleem al i
 - **Verbeteringen, optimalisatie en fixes voor de communitypatch:** `ShifterSc (JayF10001)`
 - **Licentie:** [MIT](LICENSE)
 - **Spelbestanden:** *Need for Speed: The Run* is eigendom van Electronic Arts Inc. Niet-commercieel.
-
-**Reikwijdte van de licentie:** MIT dekt de documentatie, release-opmerkingen, `.cmd`-installers en fix-scripts, Python-build- en controletools en release-metadata — inclusief zulke bestanden in toekomstige patches en fix-releases. MIT geldt **niet** voor *Need for Speed: The Run*, de Frostbite 2-engine, EA-assets, de Xbox 360-inhoud van Italian Pack of geconverteerde afgeleiden; die behoren toe aan hun respectieve rechthebbenden.

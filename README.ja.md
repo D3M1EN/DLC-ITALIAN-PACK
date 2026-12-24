@@ -54,7 +54,7 @@
 ![Need for Speed: The Run の Italian Pack DLC](features.jpg)
 
 - **Italian Pack DLCの内容：**
-  - **Driver Level上限：** 30から40に引き上げ。このビルドではプレイヤーレベルを **51** まで設定。
+  - **Driver Level上限：** 30から40に引き上げ。
   - **車種：** 標準車7台、Signature Edition 4台、*Need for Speed* Edition 4台。Alfa Romeo 8C Competizione（Stock、Need for Speed、「Serpent」）；Lamborghini Diablo SV（Stock、Need for Speed、「Sunspot」）；Lamborghini Gallardo LP 570-4 Superleggera（Stock、「Criminal」）；Lancia Delta HF Integrale Evoluzione II（Stock、「Mud」、Need for Speed）；Maserati GranTurismo MC Stradale（Stock、Need for Speed、「Strade」）；Maserati MC12（Stock）；Pagani Zonda R（Stock）。
   - **Challenge Series：** *Italian Challenges*（5レース）、*Italy vs. The World*（5レース）、*Dr Pepper Challenge*（3イベント）。別セットとして*Signature Edition*と*Signature vs. NFS*も収録。
   - **マルチプレイのプレイリスト：** *Italian Motor Racing*、*Weekly Featured Playlists*。
@@ -74,5 +74,3 @@
 - **コミュニティパッチの改善・最適化・修正：** `ShifterSc (JayF10001)`
 - **ライセンス：** [MIT](LICENSE) は作者のオリジナルコードとドキュメントに適用されます。
 - **ゲームアセット：** *Need for Speed: The Run* とDLCの権利は各権利者に帰属します。MODは無料で、任意の寄付は作者への感謝です。
-
-**ライセンスの範囲：** MIT はドキュメント、リリースノート、`.cmd` インストーラーと修正スクリプト、Python のビルド・検証ツール、リリースメタデータに適用されます（将来のパッチや修正リリースで追加されるファイルも含む）。MIT は *Need for Speed: The Run*、Frostbite 2 エンジン、EA のアセット、Xbox 360 版 Italian Pack のコンテンツおよびその変換物には適用**されません**。これらの権利は各権利者に帰属します。

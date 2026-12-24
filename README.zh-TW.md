@@ -53,7 +53,7 @@
 ![Need for Speed: The Run 的 Italian Pack DLC](features.jpg)
 
 - **Italian Pack DLC 內容：**
-  - **Driver Level 上限：** 從 30 提升至 40。本版本將玩家等級設定至 **51**。
+  - **Driver Level 上限：** 從 30 提升至 40。
   - **車款：** 7 輛標準車、4 輛 Signature Edition、4 輛 *Need for Speed* Edition：Alfa Romeo 8C Competizione（Stock、Need for Speed、「Serpent」）；Lamborghini Diablo SV（Stock、Need for Speed、「Sunspot」）；Lamborghini Gallardo LP 570-4 Superleggera（Stock、「Criminal」）；Lancia Delta HF Integrale Evoluzione II（Stock、「Mud」、Need for Speed）；Maserati GranTurismo MC Stradale（Stock、Need for Speed、「Strade」）；Maserati MC12（Stock）；Pagani Zonda R（Stock）。
   - **Challenge Series：** *Italian Challenges*（5 場）、*Italy vs. The World*（5 場）及 *Dr Pepper Challenge*（3 場），另有 *Signature Edition* 與 *Signature vs. NFS* 賽事組。
   - **多人遊戲播放清單：** *Italian Motor Racing* 與 *Weekly Featured Playlists*。
@@ -73,5 +73,3 @@
 - **社群修補程式的改進、最佳化與修正：** `ShifterSc (JayF10001)`
 - **授權：** [MIT](LICENSE) 適用於作者原創程式碼與文件。
 - **遊戲資產：** *Need for Speed: The Run* 與 DLC 的權利屬於各自權利人。本 MOD 免費提供；自願贊助是對作者工作的感謝。
-
-**授權範圍：** MIT 適用於文件、發行說明、`.cmd` 安裝程式與修正腳本、Python 建置與驗證工具，以及發行中繼資料 — 包含未來修補與修正版本新增的此類檔案。MIT **不**適用於 *Need for Speed: The Run*、Frostbite 2 引擎、EA 資產、Xbox 360 版 Italian Pack 內容或其轉換衍生品；其權利屬於各自權利人。

@@ -56,7 +56,7 @@
 ![Italian Pack DLC у Need for Speed: The Run](features.jpg)
 
 - **Склад DLC Italian Pack:**
-  - **Ліміт Driver Level:** підвищення з 30 до 40. У цій збірці рівень гравця налаштовано до **51**.
+  - **Ліміт Driver Level:** підвищення з 30 до 40.
   - **Автомобілі:** 7 базових авто, 4 Signature Edition та 4 *Need for Speed* Edition: Alfa Romeo 8C Competizione (Stock, Need for Speed, «Serpent»); Lamborghini Diablo SV (Stock, Need for Speed, «Sunspot»); Lamborghini Gallardo LP 570-4 Superleggera (Stock, «Criminal»); Lancia Delta HF Integrale Evoluzione II (Stock, «Mud», Need for Speed); Maserati GranTurismo MC Stradale (Stock, Need for Speed, «Strade»); Maserati MC12 (Stock); Pagani Zonda R (Stock).
   - **Challenge Series:** *Italian Challenges* (5 гонок), *Italy vs. The World* (5 гонок) та *Dr Pepper Challenge* (3 події); також окремі набори *Signature Edition* і *Signature vs. NFS*.
   - **Мультиплеєрні плейлисти:** *Italian Motor Racing* та *Weekly Featured Playlists*.
@@ -76,5 +76,3 @@
 - **Покращення, оптимізація та виправлення спільнотного патча:** `ShifterSc (JayF10001)`
 - **Ліцензія:** [MIT](LICENSE) поширюється на оригінальний код і документацію автора.
 - **Ігрові активи:** права на *Need for Speed: The Run* та його DLC належать відповідним правовласникам. Модифікація безкоштовна. Добровільні внески — це подяка автору за роботу.
-
-**Обсяг ліцензії:** MIT поширюється на документацію, опис релізів, `.cmd`-інсталятори та фікс-скрипти, Python-інструменти збірки й перевірки, а також метадані релізів — включно з такими файлами, що з’являться в майбутніх патчах і фікс-релізах. MIT **не** поширюється на *Need for Speed: The Run*, рушій Frostbite 2, активи EA, контент Italian Pack з Xbox 360 та конвертовані похідні; права на них належать відповідним правовласникам.

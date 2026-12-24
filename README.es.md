@@ -53,7 +53,7 @@ Este mod es gratuito. Las contribuciones voluntarias agradecen al autor el traba
 ![Italian Pack DLC en Need for Speed: The Run](features.jpg)
 
 - **Contenido del DLC Italian Pack:**
-  - **Límite de Driver Level:** sube de 30 a 40. Esta versión configura el nivel del jugador hasta **51**.
+  - **Límite de Driver Level:** sube de 30 a 40.
   - **Coches:** 7 de serie, 4 Signature Edition y 4 *Need for Speed* Edition: Alfa Romeo 8C Competizione (Stock, Need for Speed, «Serpent»); Lamborghini Diablo SV (Stock, Need for Speed, «Sunspot»); Lamborghini Gallardo LP 570-4 Superleggera (Stock, «Criminal»); Lancia Delta HF Integrale Evoluzione II (Stock, «Mud», Need for Speed); Maserati GranTurismo MC Stradale (Stock, Need for Speed, «Strade»); Maserati MC12 (Stock); Pagani Zonda R (Stock).
   - **Challenge Series:** *Italian Challenges* (5 carreras), *Italy vs. The World* (5 carreras) y *Dr Pepper Challenge* (3 eventos), además de los conjuntos separados *Signature Edition* y *Signature vs. NFS*.
   - **Listas multijugador:** *Italian Motor Racing* y *Weekly Featured Playlists*.
@@ -73,5 +73,3 @@ Primero revisa los [issues existentes](../../issues) para comprobar si ya se inf
 - **Mejoras, optimización y correcciones del parche comunitario:** `ShifterSc (JayF10001)`
 - **Licencia:** [MIT](LICENSE) se aplica al código original y a la documentación del autor.
 - **Activos del juego:** los derechos de *Need for Speed: The Run* y su DLC pertenecen a sus respectivos titulares. El mod es gratuito; las contribuciones voluntarias son un agradecimiento al autor.
-
-**Alcance de la licencia:** MIT cubre la documentación, las notas de versión, los instaladores `.cmd` y scripts de corrección, las herramientas Python de compilación y verificación y los metadatos de versión — incluidos los archivos añadidos en futuros parches y versiones de corrección. MIT **no** cubre *Need for Speed: The Run*, el motor Frostbite 2, los activos de EA, el contenido Italian Pack de Xbox 360 ni sus derivados convertidos; estos pertenecen a sus respectivos titulares.

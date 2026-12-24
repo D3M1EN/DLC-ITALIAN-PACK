@@ -54,7 +54,7 @@ Ce mod est gratuit. Les contributions volontaires remercient l’auteur pour le 
 ![Italian Pack DLC dans Need for Speed: The Run](features.jpg)
 
 - **Contenu du DLC Italian Pack :**
-  - **Limite de Driver Level :** augmentée de 30 à 40. Cette version configure le niveau du joueur jusqu’à **51**.
+  - **Limite de Driver Level :** augmentée de 30 à 40.
   - **Voitures :** 7 modèles de série, 4 Signature Edition et 4 *Need for Speed* Edition : Alfa Romeo 8C Competizione (Stock, Need for Speed, « Serpent ») ; Lamborghini Diablo SV (Stock, Need for Speed, « Sunspot ») ; Lamborghini Gallardo LP 570-4 Superleggera (Stock, « Criminal ») ; Lancia Delta HF Integrale Evoluzione II (Stock, « Mud », Need for Speed) ; Maserati GranTurismo MC Stradale (Stock, Need for Speed, « Strade ») ; Maserati MC12 (Stock) ; Pagani Zonda R (Stock).
   - **Challenge Series :** *Italian Challenges* (5 courses), *Italy vs. The World* (5 courses) et *Dr Pepper Challenge* (3 épreuves), ainsi que les ensembles séparés *Signature Edition* et *Signature vs. NFS*.
   - **Playlists multijoueur :** *Italian Motor Racing* et *Weekly Featured Playlists*.
@@ -74,5 +74,3 @@ Consultez d’abord les [issues existants](../../issues) pour vérifier si le pr
 - **Améliorations, optimisation et corrections du patch communautaire :** `ShifterSc (JayF10001)`
 - **Licence :** [MIT](LICENSE) couvre le code original et la documentation de l’auteur.
 - **Ressources du jeu :** les droits sur *Need for Speed: The Run* et son DLC appartiennent à leurs titulaires respectifs. Le mod est gratuit ; les contributions volontaires remercient l’auteur.
-
-**Portée de la licence :** MIT couvre la documentation, les notes de version, les installateurs `.cmd` et scripts de correctifs, les outils Python de build et de vérification ainsi que les métadonnées de version — y compris les fichiers ajoutés dans de futurs correctifs et versions de correction. MIT ne couvre **pas** *Need for Speed: The Run*, le moteur Frostbite 2, les ressources EA, le contenu Italian Pack Xbox 360 ni ses dérivés convertis ; ceux-ci appartiennent à leurs titulaires respectifs.
